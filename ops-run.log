@@ -1,4 +1,4 @@
-run 73 at 2026-11-28T21:54:11Z, commit fa17c09
+run 74 at 2026-11-28T22:34:32Z, commit 552e5b6
 
 DOPPLER_TOKEN: missing
 DOPPLER_SERVICE_TOKEN: missing
@@ -6,281 +6,37 @@ GOOGLE_CLIENT_ID: missing
 GOOGLE_CLIENT_SECRET: missing
 
 BOX_KUBECONFIG: set; API server port 6443
-now ET Sat 2026-11-28 16:54:00
-## futures
-/api/futures/contracts -> 403 237b 0.063539s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-   symbol field undefined root field undefined
-   matches 0: 
-[eval]:1
-(function(){const j=JSON.parse(require("fs").readFileSync(process.argv[1]));const d=j.data||[];const k=Object.keys(d[0]||{});const sym=k.find(x=>/symbol|contract|ticker|code/i.test(x));const root=k.find(x=>/root|product|underlying|group/i.test(x));console.log("   symbol field "+sym+" root field "+root);const want=/^(ES|NQ|RTY|YM|VX|ZN|ZB|ZT|CL|GC|DX|6E|BTC|MES|MNQ)/;const hit=d.filter(r=>want.test(String(r[sym]||""))||want.test(String(r[root]||"")));console.log("   matches "+hit.length+": "+hit.slice(0,40).map(r=>r[sym]).join(" "));console.log("   sample "+JSON.stringify(hit[0]||d[0]).slice(0,500))})()
-front ES guess: []
-/api/futures/ES/stats -> 403 237b 0.052854s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ES/candles -> 403 237b 0.051269s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESZ6/stats -> 403 237b 0.053992s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESZ6/candles -> 403 237b 0.072597s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESZ26/stats -> 403 237b 0.047709s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESZ26/candles -> 403 237b 0.050660s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESH7/stats -> 403 237b 0.049661s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ESH7/candles -> 403 237b 0.052825s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ES1!/stats -> 403 237b 0.050950s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ES1!/candles -> 403 237b 0.057282s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/NQZ6/stats -> 403 237b 0.049257s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/NQZ6/candles -> 403 237b 0.048584s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/VXZ6/stats -> 403 237b 0.052089s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/VXZ6/candles -> 403 237b 0.051130s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ZNZ6/stats -> 403 237b 0.052494s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/ZNZ6/candles -> 403 237b 0.049284s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/CLF7/stats -> 403 237b 0.050933s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/CLF7/candles -> 403 237b 0.049673s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/GCZ6/stats -> 403 237b 0.049597s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/GCZ6/candles -> 403 237b 0.055987s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/flow?limit=2 -> 403 237b 0.050020s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-/api/futures/display_factors -> 403 237b 0.056573s
-   top[code,message] object keys code,message
-   body {"code":"futures_access_required","message":"This endpoint requires the Advanced API tier or the futures data add-on. Contact oskar@unusualwhales.com, enterprise@unusualwhales.com or nastja.petrovic@unusualwhales.com to request access."}
-## ready-made levels and distribution
-/api/stock/SPY/gex-levels -> 200 222b 0.058637s
-   top[data] object keys call_wall,date,gamma_flip,gamma_magnet,nearby_flips,put_wall,source,time
-   body {"call_wall":"729","date":"2026-11-27","gamma_flip":"729.95","gamma_magnet":"729","nearby_flips":["729.95","726.63","730.62","725.17","724.23"],"put_wall":"728","source":"vol","time":"2026-11-27T18:15:00.000000Z"}
-/api/stock/SPY/interpolated-iv/distribution -> 200 1271b 0.051955s
-   top[data] rows 6 keys max,min,date,ticker,days,median,percentile,volatility,samples,first_date,q1,q3
-   first {"max":"0.393","min":"0.060","date":"2026-11-27","ticker":"SPY","days":7,"median":"0.127000","percentile":"0.8964","volatility":"0.216","samples":251,"first_date":"2025-11-28","q1":"0.109000","q3":"0.159500"}
-   last {"max":"0.231","min":"0.174","date":"2026-11-27","ticker":"SPY","days":365,"median":"0.187000","percentile":"0.9124","volatility":"0.205","samples":251,"first_date":"2025-11-28","q1":"0.182000","q3":"0.192000"}
-/api/stock/SPY/volatility/term-structure/distribution -> 200 6993b 0.089533s
-   top[data] rows 26 keys max,min,date,ticker,median,percentile,volatility,expiry,samples,first_date,dte,q1,q3
-   first {"max":"0.3621860423312065","min":"0.1275243156717637","date":"2026-11-27","ticker":"SPY","median":"0.153420","percentile":"0.6000","volatility":"0.1611020179221065","expiry":"2026-11-30","samples":130,"first_date":"2026-05-26","dte":3,"q1":"0.140291","q3":"0.169035"}
-   last {"max":"0.2321070467177889","min":"0.1762428022566821","date":"2026-11-27","ticker":"SPY","median":"0.181556","percentile":"0.8864","volatility":"0.2032452475494518","expiry":"2027-09-30","samples":44,"first_date":"2026-09-28","dte":307,"q1":"0.178518","q3":"0
-/api/stock/SPY/volatility/context -> 200 708b 0.057945s
-   top[data] object keys date,ticker,skew,expiry,market,iv_rank,iv_percentile,iv30,earnings_date,rv,term_structure,iv_rv_ratio,earnings_report_time,rv_days
-   body {"date":"2026-11-27","ticker":"SPY","skew":{"label":"put_rich","delta":25,"risk_reversal":0.0743204409311312,"scaled":0.3753557622784404},"expiry":{"iv":0.2008842931141656,"expiry":"2026-12-24","implied_move":26.96431916324375,"dte":27,"implied_move_perc":0.03703933241424351,"earnings_in_expiry":false},"market":{"vix":null,"missing_periscope":true,"vix3m":null,"vix_curve_inverted":false,"vix_futures_regime":"flat"},"iv_rank":40.4432,"iv_percentile":88.8,"iv30":0.198,"earnings_date":null,"rv":0.31618,"term_structure":{"iv_30d":0.198,"iv_90d":0.193,"regime":"backwardation","slope":-0.02525252525
-/api/stock/SPY/volatility/character -> 200 13381b 0.058793s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-06-09","character":"moderate","half_life_days":"33.04462181231879","hurst_rv":"0.7030394642855705"},{"date":"2026-06-10","character":"moderate","half_life_days":"33.003750254178456","hurst_rv":"0.7030394642855705"},{"date":"2026-06-11","character":"moderate","half_life_days":"33.02320860816989","hurst_rv":"0.7056465073074899"},{"date":"2026-06-12","character":"moderate","half_life_days":"33.21546975491928","hurst_rv":"0.6974037556545524"},{"date":"2026-06-15","character
-/api/stock/SPY/volatility/anomaly -> 200 9029b 0.060343s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-06-09","direction":"short_vol","score":"53.96406426810677"},{"date":"2026-06-10","direction":"short_vol","score":"48.20482815616934"},{"date":"2026-06-11","direction":"short_vol","score":"42.52482487313761"},{"date":"2026-06-12","direction":"short_vol","score":"40.46120581778468"},{"date":"2026-06-15","direction":"neutral","score":"16.645505454262455"},{"date":"2026-06-16
-/api/stock/SPY/volatility/option-sentiment -> 200 17439b 0.066140s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-03-20","direction":"neutral","score":"-9.14","vwks":"0.001391","avar":"-0.050923"},{"date":"2026-03-23","direction":"neutral","score":"-9.9","vwks":"0.001275","avar":"-0.054265"},{"date":"2026-03-24","direction":"neutral","score":"-12.18","vwks":"-0.002183","avar":"-0.052693"},{"date":"2026-03-25","direction":"neutral","score":"-11.58","vwks":"-0.001935","avar":"-0.050627
-/api/stock/SPY/volatility/variance-risk-premium -> 200 57348b 0.062302s
-   top[data] rows 231 keys date,ticker,rank,implied_volatility,realized_volatility,realized_volatility_days,implied_volatility_days,realized_date,risk_premium
-   first {"date":"2025-11-28","ticker":"SPY","rank":"0.79116465863453815261","implied_volatility":"0.135000","realized_volatility":"0.083182","realized_volatility_days":21,"implied_volatility_days":30,"realized_date":"2025-12-29","risk_premium":"0.051818"}
-   last {"date":"2026-10-29","ticker":"SPY","rank":"0.00000000000000000000","implied_volatility":"0.130000","realized_volatility":"0.316180","realized_volatility_days":21,"implied_volatility_days":30,"realized_date":"2026-11-27","risk_premium":"-0.186180"}
-/api/stock/SPY/option-stance -> 422 46b 0.049553s
-   top[error] object keys error
-   body {"error":"stance query parameter is required"}
-/api/stock/SPY/options-pulse -> 200 2943b 0.050663s
-   top[data,date] object keys latest,intraday
-   body {"latest":{"put_txn":427952,"call_txn":428242,"sntm_score":0,"trd_dt":"2026-11-27","undly":"SPY","hr_min":"1300","intvl_sntm_score":0.05},"intraday":[{"put_txn":43579,"call_txn":23112,"sntm_score":-0.31,"trd_dt":"2026-11-27","undly":"SPY","hr_min":"0940","intvl_sntm_score":-0.31},{"put_txn":76552,"call_txn":49638,"sntm_score":-0.21,"trd_dt":"2026-11-27","undly":"SPY","hr_min":"0950","intvl_sntm_score":-0.11},{"put_txn":100938,"call_txn":71225,"sntm_score":-0.17,"trd_dt":"2026-11-27","undly":"SPY
-/api/stock/SPY/quote -> 200 856b 0.055087s
-   top[data] object keys last_trade,market_time,quote,quote_statistics,quote_values
-   body {"last_trade":{"price":"731.3","time":1795816757028,"vol":40436705},"market_time":"postmarket","quote":{"ask":{"price":"0.000","size":0},"bid":{"price":"0.000","size":0},"time":1795816800170},"quote_statistics":{"postmarket":{"midpoint_changes":24664,"quote_changes":33423,"size_only_changes":8759,"spread_tightened":14806,"spread_unchanged":8759,"spread_widened":9858},"premarket":{"midpoint_changes
-/api/stock/SPY/historical-risk-reversal-skew?delta=25&expiry=2026-12-04 -> 200 2231b 0.054001s
-   top[data] rows 26 keys date,ticker,delta,risk_reversal
-   first {"date":"2026-10-22","ticker":"SPY","delta":25,"risk_reversal":"0.03575262711341551"}
-   last {"date":"2026-11-27","ticker":"SPY","delta":25,"risk_reversal":"0.0540350869851159"}
-/api/stock/SPY/option/stock-price-levels -> 200 257462b 0.072568s
-   top[data] rows 4908 keys price,call_volume,put_volume
-   first {"price":723.0099,"call_volume":49,"put_volume":26}
-   last {"price":723.77,"call_volume":1133,"put_volume":2245}
-/api/stock/SPY/stock-volume-price-levels -> 200 1201170b 0.178360s
-   top[data] rows 27511 keys price,lit_vol,off_vol
-   first {"price":730.3915,"lit_vol":0,"off_vol":4}
-   last {"price":721.1909,"lit_vol":0,"off_vol":100}
-/api/stock/SPY/unusualness -> 200 151b 0.066317s
-   top[data] object keys date,stock_vol_pctile,stock_vol_decile,opt_vol_pctile,opt_vol_decile,opt_samples,stock_samples
-   body {"date":"2026-11-27","stock_vol_pctile":35.5,"stock_vol_decile":4,"opt_vol_pctile":2.2,"opt_vol_decile":1,"opt_samples":93,"stock_samples":93}
-/api/stock/SPY/greek-flow -> 200 158544b 0.071507s
-   top[data] rows 342 keys timestamp,ticker,transactions,volume,dir_delta_flow,dir_vega_flow,otm_dir_delta_flow,otm_dir_vega_flow,otm_total_delta_flow,otm_total_vega_flow,total_delta_flow,total_vega_flow
-   first {"timestamp":"2026-11-27T12:30:00Z","ticker":"SPY","transactions":1082,"volume":4361,"dir_delta_flow":"1099.059612281124689600","dir_vega_flow":"22034.540953059609864500","otm_dir_delta_flow":"-9400.680775021414010400","otm_dir_vega_flow":"17985.245894107133949200","otm_total_delta_flow":"18554.9404
-   last {"timestamp":"2026-11-27T18:15:00Z","ticker":"SPY","transactions":1,"volume":1,"dir_delta_flow":"3.80258501651685200","dir_vega_flow":"11.8417518292933300","otm_dir_delta_flow":"3.80258501651685200","otm_dir_vega_flow":"11.8417518292933300","otm_total_delta_fl
-/api/stock/SPX/gex-levels -> 200 229b 0.054988s
-   top[data] object keys call_wall,date,gamma_flip,gamma_magnet,nearby_flips,put_wall,source,time
-   body {"call_wall":"7310","date":"2026-11-27","gamma_flip":"7260.3","gamma_magnet":"7285","nearby_flips":["7260.3","7252.45","7245.34","7235.25","7358.77"],"put_wall":"7285","source":"vol","time":"2026-11-27T18:15:00.000000Z"}
-/api/stock/SPX/interpolated-iv/distribution -> 200 1271b 0.061007s
-   top[data] rows 6 keys max,min,date,ticker,days,median,percentile,volatility,samples,first_date,q1,q3
-   first {"max":"0.305","min":"0.019","date":"2026-11-27","ticker":"SPX","days":7,"median":"0.126000","percentile":"0.8669","volatility":"0.190","samples":248,"first_date":"2025-11-28","q1":"0.111750","q3":"0.150250"}
-   last {"max":"0.230","min":"0.172","date":"2026-11-27","ticker":"SPX","days":365,"median":"0.185000","percentile":"0.9124","volatility":"0.204","samples":251,"first_date":"2025-11-28","q1":"0.179000","q3":"0.190000"}
-/api/stock/SPX/volatility/term-structure/distribution -> 200 3243b 0.052874s
-   top[data] rows 12 keys max,min,date,ticker,median,percentile,volatility,expiry,samples,first_date,dte,q1,q3
-   first {"max":"0.32679519664489","min":"0.1339547569880757","date":"2026-11-27","ticker":"SPX","median":"0.176340","percentile":"0.9084","volatility":"0.2047166234600193","expiry":"2026-12-18","samples":251,"first_date":"2025-11-28","dte":21,"q1":"0.155592","q3":"0.183856"}
-   last {"max":"0.230042203010783","min":"0.17724292930859","date":"2026-11-27","ticker":"SPX","median":"0.185266","percentile":"0.8387","volatility":"0.2048203258556077","expiry":"2027-11-19","samples":31,"first_date":"2026-10-15","dte":357,"q1":"0.181736","q3":"0.19
-/api/stock/SPX/volatility/context -> 200 720b 0.060969s
-   top[data] object keys date,ticker,skew,expiry,market,iv_rank,iv_percentile,iv30,rv,earnings_date,iv_rv_ratio,term_structure,earnings_report_time,rv_days
-   body {"date":"2026-11-27","ticker":"SPX","skew":{"label":"put_rich","delta":25,"risk_reversal":0.0742988575508059,"scaled":0.37524675530710044},"expiry":{"iv":0.191936661909857,"expiry":"2026-12-28","implied_move":null,"dte":31,"missing_periscope":true,"implied_move_perc":0.03794650270270795,"earnings_in_expiry":false},"market":{"vix":null,"missing_periscope":true,"vix3m":null,"vix_curve_inverted":false,"vix_futures_regime":"flat"},"iv_rank":55.914,"iv_percentile":88.4,"iv30":0.198,"rv":0.316456,"earnings_date":null,"iv_rv_ratio":0.6256793993477766,"term_structure":{"iv_30d":0.198,"iv_90d":0.192,"i
-/api/stock/SPX/volatility/character -> 200 13375b 0.055753s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-06-09","character":"moderate","half_life_days":"32.27676351366191","hurst_rv":"0.706272053515827"},{"date":"2026-06-10","character":"moderate","half_life_days":"32.26784124068915","hurst_rv":"0.706272053515827"},{"date":"2026-06-11","character":"moderate","half_life_days":"32.330456557514395","hurst_rv":"0.7046765502381445"},{"date":"2026-06-12","character":"moderate","half_life_days":"32.557174624483075","hurst_rv":"0.7017581594456122"},{"date":"2026-06-15","character"
-/api/stock/SPX/volatility/anomaly -> 200 9066b 0.052594s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-06-09","direction":"short_vol","score":"36.384013381428844"},{"date":"2026-06-10","direction":"short_vol","score":"46.58088873809447"},{"date":"2026-06-11","direction":"short_vol","score":"26.52124100273831"},{"date":"2026-06-12","direction":"neutral","score":"-7.729713756315435"},{"date":"2026-06-15","direction":"neutral","score":"-21.96055715045253"},{"date":"2026-06-16
-/api/stock/SPX/volatility/option-sentiment -> 200 17562b 0.054572s
-   top[data] object keys history,latest
-   body {"history":[{"date":"2026-03-20","direction":"bearish","score":"-42.22","vwks":"-0.032665","avar":"-0.088616"},{"date":"2026-03-23","direction":"bearish","score":"-30.65","vwks":"-0.017501","avar":"-0.087643"},{"date":"2026-03-24","direction":"bearish","score":"-33.62","vwks":"-0.021092","avar":"-0.08902"},{"date":"2026-03-25","direction":"bearish","score":"-36.44","vwks":"-0.025296","avar":"-0.08
-/api/stock/SPX/volatility/variance-risk-premium -> 200 57101b 0.052869s
-   top[data] rows 230 keys date,ticker,rank,implied_volatility,realized_volatility,realized_volatility_days,implied_volatility_days,realized_date,risk_premium
-   first {"date":"2025-11-28","ticker":"SPX","rank":"0.78225806451612903226","implied_volatility":"0.139000","realized_volatility":"0.087929","realized_volatility_days":21,"implied_volatility_days":30,"realized_date":"2025-12-29","risk_premium":"0.051071"}
-   last {"date":"2026-10-29","ticker":"SPX","rank":"0.00000000000000000000","implied_volatility":"0.042000","realized_volatility":"0.316456","realized_volatility_days":21,"implied_volatility_days":30,"realized_date":"2026-11-27","risk_premium":"-0.274456"}
-/api/stock/SPX/option-stance -> 422 46b 0.050380s
-   top[error] object keys error
-   body {"error":"stance query parameter is required"}
-/api/stock/SPX/options-pulse -> 200 58b 0.052078s
-   top[data,date] object keys latest,intraday
-   body {"latest":null,"intraday":[]}
-/api/stock/SPX/quote -> 404 76b 0.047777s
-   top[error] object keys error
-   body {"error":{"code":"stock_quote_not_found","message":"Stock quote not found"}}
-/api/stock/SPX/historical-risk-reversal-skew?delta=25&expiry=2026-12-04 -> 200 11b 0.053156s
-   top[data] rows 0 keys 
-   first {}
-/api/stock/SPX/option/stock-price-levels -> 200 195477b 0.077959s
-   top[data] rows 3929 keys price,call_volume,put_volume
-   first {"price":7280.33,"call_volume":14,"put_volume":0}
-   last {"price":7242.5,"call_volume":2,"put_volume":8}
-/api/stock/SPX/stock-volume-price-levels -> 200 11b 0.055220s
-   top[data] rows 0 keys 
-   first {}
-/api/stock/SPX/unusualness -> 200 150b 0.050020s
-   top[data] object keys date,stock_vol_pctile,stock_vol_decile,opt_vol_pctile,opt_vol_decile,opt_samples,stock_samples
-   body {"date":"2026-11-27","stock_vol_pctile":0,"stock_vol_decile":1,"opt_vol_pctile":4.3,"opt_vol_decile":1,"opt_samples":93,"stock_samples":93}
-/api/stock/SPX/greek-flow -> 200 106705b 0.067182s
-   top[data] rows 228 keys timestamp,ticker,transactions,volume,dir_delta_flow,dir_vega_flow,otm_dir_delta_flow,otm_dir_vega_flow,otm_total_delta_flow,otm_total_vega_flow,total_delta_flow,total_vega_flow
-   first {"timestamp":"2026-11-27T14:30:00Z","ticker":"SPX","transactions":7379,"volume":22937,"dir_delta_flow":"-38601.8212373889062932500","dir_vega_flow":"632499.25276841863169746300","otm_dir_delta_flow":"-12197.7662289779189932500","otm_dir_vega_flow":"264189.605760880725687800","otm_total_delta_flow":"
-   last {"timestamp":"2026-11-27T18:18:00Z","ticker":"SPX","transactions":6,"volume":292,"dir_delta_flow":"-4324.5155215108593000","dir_vega_flow":"169249.54942219838600","otm_dir_delta_flow":"-2098.1025959134306000","otm_dir_vega_flow":"137067.69135919431000","otm_to
-/api/stock/SPXW/expiry-breakdown -> 200 2845b 0.054410s
-   top[data] rows 38 keys expires,open_interest,volume,chains
-   first {"expires":"2026-11-27","open_interest":706247,"volume":2255700,"chains":822}
-   last {"expires":"2027-09-30","open_interest":37140,"volume":517,"chains":904}
-/api/stock/SPXW/volatility/term-structure -> 200 7207b 0.055781s
-   top[data] rows 38 keys date,ticker,volatility,expiry,implied_move,dte,missing_periscope,implied_move_perc
-   first {"date":"2026-11-27","ticker":"SPXW","volatility":"1.50551964469962","expiry":"2026-11-27","implied_move":null,"dte":0,"missing_periscope":true,"implied_move_perc":"0.001946427960926919"}
-   last {"date":"2026-11-27","ticker":"SPXW","volatility":"0.20296698231725","expiry":"2027-09-30","implied_move":null,"dte":307,"missing_periscope":true,"implied_move_perc":"0.1248248616921162"}
-/api/group-flow/mag7/greek-flow -> 200 237478b 0.076779s
-   top[data] rows 340 keys timestamp,transactions,volume,flow_group,net_call_volume,net_call_premium,net_put_volume,net_put_premium,dir_delta_flow,dir_vega_flow,otm_dir_delta_flow,otm_dir_vega_flow,otm_net_call_premium,otm_net_call_volume,otm_net_put_premium,otm_net_put_volume,otm_total_delta_flow,otm_total_vega_flow,total_delta_flow,total_vega_flow
-   first {"timestamp":"2026-11-27T12:30:00Z","transactions":1763,"volume":11156,"flow_group":"mag7","net_call_volume":-1384,"net_call_premium":"-306057.00","net_put_volume":-360,"net_put_premium":"339655.00","dir_delta_flow":"-25153.3114342655231436500","dir_vega_flow":"-11166.8604987285006025600","otm_dir_d
-   last {"timestamp":"2026-11-27T18:14:00Z","transactions":120,"volume":1222,"flow_group":"mag7","net_call_volume":-391,"net_call_premium":"-43750.00","net_put_volume":279,"net_put_premium":"28125.00","dir_delta_flow":"-5249.00180202950816500","dir_vega_flow":"644.441
-/api/net-flow/expiry -> 200 36190b 0.070671s
-   top[data,date,expiration,moneyness,tide_type] rows 1 keys data,moneyness,tide_type
-   first {"data":[{"timestamp":"2026-11-27T14:30:00Z","date":"2026-11-27","net_call_premium":"-5059270.00","net_put_premium":"-8473.00","net_volume":"-11488","underlying_price":"725.19"},{"timestamp":"2026-11-27T14:31:00Z","date":"2026-11-27","net_call_premium":"-5685676.00","net_put_premium":"-78825.00","ne
-## market
-/api/market/daily-report -> 200 71303b 0.054567s
-   top[data] object keys date,vol,flow,skew,catalysts,stock_movers,tide,unusual_options
-   body {"date":"2026-11-27","vol":{"cheapest":[{"date":"2026-11-27","ticker":"MDLN","components":{"iv_percentile":{"raw":3.8,"value":-0.924},"regime_score":{"crash_probability":0.2822246373360884,"raw":-1.4994414546146793,"value":-1},"skew_percentile":{"percentile":0.576271186440678,"raw":-0.0036593845969398304,"value":0.15254237288135597},"vov_percentile":{"raw":32.5243,"value":-0.17475700000000005},"vrp_z":{"mean":0.028953225806451703,"raw":-0.350821,"std":0.1795683987274138,"value":-0.7049759840778961}},"direction":"long_vol","updated_at":"2026-11-27T23:15:06.713239Z","score":"-59.96249892911655","sample_size":5},{"date":"2026-11-27","ticker":"DSGR","components":{"iv_percentile":{"raw":5.2,"value":-0.896},"regime_score":{"crash_probability":0,"raw":-1.0028054588454804,"value":-1},"skew_percentile":{"percentile":0.12403100775193798,"raw":-0.12676853902191026,"value":-0.751937984496124},"vov_percentile":{"raw":null,"value":null},"vrp_z":{"mean":-0.006464418326693212,"raw":0.012947,"std":0.6710160467078478,"value":0.00964279886794059}},"direction":"long_vol","updated_at":"2026-11-27T15:15:04.278417Z","score":"-57.54092447223959","sample_size":4},{"date":"2026-11-27","ticker":"IOVA","components":{"iv_percentile":{"raw":10.1,"value":-0.798},"regime_score":{"crash_probability":0,"raw":-1.017174191721864,"value":-1},"skew_percentile":{"percentile":0.6414342629482072,"raw":-0.02705517273957901,"value":0.2828685258964143},"vov_percentile":{"raw":31.746,"value":-0.18254000000000004},"vrp_z
-/api/economy/cpi -> 403 230b 0.054533s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or contact dev@unusualwhales.com."}
-/api/economy/fed-funds -> 403 230b 0.056461s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or co
-/api/economy/treasury-yield -> 403 230b 0.048753s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or contact dev@unusualwhales.com."}
-/api/economy/vix -> 403 230b 0.051556s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or co
-/api/commodities/wti -> 403 230b 0.055070s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or contact dev@unusualwhales.com."}
-/api/commodities/gold -> 403 230b 0.051981s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or contact dev@unusualwhales.com."}
-/api/commodities/crude-oil -> 403 230b 0.052844s
-   top[code,message] object keys code,message
-   body {"code":"advanced_tier_required","message":"This endpoint requires the Advanced API tier or higher. Visit https://unusualwhales.com/dashboard/api?utm_source=api&utm_campaign=json_msg to upgrade, or co
-/api/crypto/BTC-USD/state -> 200 203b 0.055280s
-   top[data] object keys timestamp,date,pair,close_24h,high_24h,low_24h,open_24h,volume_24h
-   body {"timestamp":"2026-11-28T21:54:07Z","date":"2026-11-28","pair":"BTC-USD","close_24h":"59210.75","high_24h":"60200","low_24h":"58825.44","open_24h":"59721.92","volume_24h":"284392950.8828639050"}
-/api/crypto/BTCUSD/state -> 200 13b 0.054185s
-   top[data] object keys 
-   body null
-/api/seasonality/market -> 200 30830b 0.082566s
-   top[data] rows 168 keys month,ticker,years,max_change,min_change,avg_change,median_change,positive_closes,positive_months_perc
-   first {"month":1,"ticker":"IWM","years":20,"max_change":"0.1132","min_change":"-0.0967","avg_change":"0.0002","median_change":"-0.0004","positive_closes":10,"positive_months_perc":"0.5000"}
-   last {"month":12,"ticker":"XLY","years":19,"max_change":"0.0595","min_change":"-0.1164","avg_change":"0.0005","median_change":"0.0093","positive_closes":12,"positive_months_perc":"0.6316"}
-/api/lit-flow/recent?limit=2 -> 200 807b 0.053871s
-   top[data] rows 2 keys size,ticker,price,volume,executed_at,canceled,premium,sale_cond_codes,nbbo_ask,nbbo_bid,ext_hour_sold_codes,market_center,nbbo_ask_quantity,nbbo_bid_quantity,tracking_id,trade_code,trade_settlement
-   first {"size":6063,"ticker":"SNDK","price":"85.36","volume":97923620,"executed_at":"2026-11-27T21:59:51Z","canceled":false,"premium":"517537.68","sale_cond_codes":null,"nbbo_ask":"85.37","nbbo_bid":"85.36",
-   last {"size":200,"ticker":"QQQ","price":"650.76","volume":35503439,"executed_at":"2026-11-27T21:59:42Z","canceled":false,"premium":"130152.00","sale_cond_codes":null,"nbbo_ask":"650.76","nbbo_bid":"650.56","ext_hour_sold_codes":"extended_hours_trade","market_center
-/api/stock/SPY/flow-recent?limit=2 -> 200 57494b 0.058446s
-   top[0,1,2,3,4,5,6,7,8,9,10,11] rows 50 keys nbbo_bid_size,expiry,nbbo_ask,bid_vol,underlying_symbol,strike,nbbo_bid,upstream_condition_detail,marketcap,option_chain_id,report_flags,sector,nbbo_bid_time,size,full_name,ask_vol,option_type,delta,no_side_vol,theo,theta,rule_id,tags,next_earnings_date,ewma_nbbo_ask,flow_alert_id,industry_type,trading_hours,stock_multi_vol,er_time,ewma_nbbo_bid,id,nbbo_ask_time,open_interest,mid_vol,price,underlying_price,implied_volatility,executed_at,premium,nbbo_ask_size,vega,rho,multi_vol,gamma,exchange,canceled,volume
-   first {"nbbo_bid_size":254,"expiry":"2026-12-11","nbbo_ask":"0.35","bid_vol":7,"underlying_symbol":"SPY","strike":"771","nbbo_bid":"0.32","upstream_condition_detail":"slan","marketcap":"762991358726","optio
-   last {"nbbo_bid_size":9,"expiry":"2026-11-30","nbbo_ask":"5.68","bid_vol":8332,"underlying_symbol":"SPY","strike":"726","nbbo_bid":"5.60","upstream_condition_detail":"auto","marketcap":"762991358726","option_chain_id":"SPY261130C00726000","report_flags":[],"sector"
-## stock screener
-order variants: distance_to_sma_10, distance_to_sma_14, distance_to_sma_20, distance_to_sma_50, distance_to_sma_200, distance_to_ema_9, distance_to_ema_14, distance_to_ema_20, distance_to_ema_21, distance_to_ema_50, distance_to_bb_14_2_upper, distance_to_bb_14_2_middle, distance_to_bb_14_2_lower, distance_to_bb_20_2_upper, distance_to_bb_20_2_middle, distance_to_bb_20_2_lower, adx, adx_14, aroon_14_down, aroon_14_up, atr, atr_14, bb_14_2_upper, bb_14_2_middle, bb_14_2_lower, bb_20_2_upper, bb_20_2_middle, bb_20_2_lower, cci, cci_14, ema9, ema_9, ema_9d, ema14, ema_14, ema_14d, ema20, ema_20, ema_20d, ema21, ema_21, ema_21d, ema50, ema_50, ema_50d, macd, macd_12_26_9, macd_12_26_9_signal, macd_signal, macd_12_26_9_histogram, macd_histogram, mfi, mfi_14, obv, rsi, rsi_14, sma10, sma_10, sma_10d, sma14, sma_14, sma_14d, sma20, sma_20, sma_20d, sma50, sma_50, sma_50d, sma200, sma_200, sma_200d, stoch_5_3_3_k, stoch_k, stoch_5_3_3_d, stoch_d, williams_r, willr_14, z_score, zscore, one_day_return_stddevs, one_week_return_stddevs, one_month_return_stddevs, iv_term_slope_180_30, steepness_180_30, distance_to_52w_high_30d_stddevs, distance_to_52w_low_30d_stddevs, log_52w_range_position_perc, change, perc_change, percentChange, percentage_change, percentchange, 1_day_perc, one_day_perc, performance_1d, return_1d, one_week_change, one_week_perc, pct_price_change_1_week, performance_1w, return_1w, one_week_close, one_month_change, one_month_perc, pct_price_change_1_month, performance_1m, return_1m, one_month_close, pct_price_change_3_month, performance_3m, return_3m, three_month_change, three_month_perc, three_month_close, pct_price_change_6_month, performance_6m, return_6m, six_month_change, six_month_perc, six_month_close, return_ytd, ytd_change, ytd_perc, ytd_return, ytd_close, one_year_change, one_year_perc, pct_price_change_1_year, performance_1y, return_1y, one_year_close, five_year_change, five_year_perc, performance_5y, return_5y, five_year_close, earnings_change_pct, earnings_perc, earnings_return, last_earnings_change, last_earnings_price, last_earnings_date, etf_share_flow, close, last_price, price, stock_price, underlying_price, prev_close, week_52_low, week_52_high, stock_volume, stock_volume_vs_avg30_volume, avg30_stock_volume, avg30_volume, marketcap, rv1d_last12q, beta, earnings_dte, years_reducing_shares_outstanding, years_increased_dividend, avg3_day_call_volume, avg_3_day_call_volume, avg3_day_put_volume, avg_3_day_put_volume, avg7_day_call_volume, avg_7_day_call_volume, avg7_day_put_volume, avg_7_day_put_volume, avg30_day_volume, avg_30_day_volume, avg30_day_call_volume, avg_30_day_call_volume, avg30_day_put_volume, avg_30_day_put_volume, option_volume, total_option_volume, volume, call_vol, call_volume, put_vol, put_volume, prev_day_option_volume, prev_2_day_option_volume, prev_3_day_option_volume, prev_4_day_option_volume, repeated_hits, option_premium, premium, total_premium, call_prem, call_premium, put_prem, put_premium, bullish_pct, bullish_perc, bearish_pct, bearish_perc, oi, open_interest, total_oi, total_open_interest, oi_vs_vol, oi_vs30_day, pc_volume_ratio, put_call_ratio, put_call_volume_ratio, perc3_day_total, perc_3_day_total, perc3_day_call, perc_3_day_call, perc3_day_put, perc_3_day_put, perc7_day_total, perc_7_day_total, perc7_day_call, perc_7_day_call, perc7_day_put, perc_7_day_put, perc30_day_total, perc_30_day_total, perc30_day_call, perc_30_day_call, perc30_day_put, perc_30_day_put, ratio30_day_total, ratio_30_day_total, ratio30_day_call, ratio_30_day_call, ratio30_day_put, ratio_30_day_put, total_oi_change, call_oi_change, put_oi_change, total_oi_change_perc, call_oi_change_perc, put_oi_change_perc, prev_call_vol_ratio, prev_put_vol_ratio, prev_opt_vol_ratio, prev_call_vol_perc, prev_put_vol_perc, prev_opt_vol_perc, net_prem_vs_vol, net_prem_vs_prem, net_prem, net_premium, net_call_prem, net_call_premium, npc, net_put_prem, net_put_premium, npp, net_premium_vol_ratio, expected_move, expected_move_30d, implied_move, implied_move_30, expected_move_pct, expected_move_pct_30d, implied_move_pct_30d, implied_move_perc, implied_move_perc_30, implied_volatility, implied_volatility_30d, iv, iv30d, iv_30d, vol_30, volatility, volatility_30, expected_move_7d, implied_move7, implied_move_7, expected_move_pct_7d, implied_move_pct_7d, implied_move_perc7, implied_move_perc_7, implied_volatility_7d, iv7d, iv_7d, vol_7, volatility7, volatility_7, iv30d1d, iv30d_1d, iv30d1w, iv30d_1w, iv30d1m, iv30d_1m, iv_rank, ivr, realized_volatility, variance_risk_premium, vrp, gex_net_change, gex_perc_change, gex_ratio, cum_dir_delta, dir_delta, cum_dir_vega, dir_vega, cum_dir_gamma, dir_gamma, new_chains, perc_call_vol_ask, perc_call_vol_bid, perc_put_vol_ask, perc_put_vol_bid, bullish_bearish_relation, call_oi, call_open_interest, put_oi, put_open_interest, avg30_day_call_oi, avg_30_day_call_oi, avg30_day_put_oi, avg_30_day_put_oi, call_volume_bid_side, put_volume_bid_side, call_volume_ask_side, put_volume_ask_side, call_premium_bid_side, put_premium_bid_side, call_premium_ask_side, put_premium_ask_side, bearish_prem, bearish_premium, bullish_prem, bullish_premium, flex_oi, flex_open_interest, flex_chain_count, flex_option_chains, open, intraday_change, intraday_change_pct, intraday_return, short_int, iv_rank1m, iv_rank_1m, ivr_1m, iv_percentile1m, iv_percentile_1m, ivp_1m, iv_percentile1y, iv_percentile_1y, ivp_1y, expected_move_1d, implied_move1, implied_move_1, expected_move_pct_1d, implied_move_pct_1d, implied_move_perc1, implied_move_perc_1, implied_volatility_1d, iv1d, iv_1d, volatility1, volatility_1, expected_move_5d, implied_move5, implied_move_5, expected_move_pct_5d, implied_move_pct_5d, implied_move_perc5, implied_move_perc_5, implied_volatility_5d, iv5d, iv_5d, volatility5, volatility_5, expected_move_14d, implied_move14, implied_move_14, expected_move_pct_14d, implied_move_pct_14d, implied_move_perc14, implied_move_perc_14, implied_volatility_14d, iv14d, iv_14d, volatility14, volatility_14, expected_move_60d, implied_move60, implied_move_60, expected_move_pct_60d, implied_move_pct_60d, implied_move_perc60, implied_move_perc_60, implied_volatility_60d, iv60d, iv_60d, volatility60, volatility_60, expected_move_90d, implied_move90, implied_move_90, expected_move_pct_90d, implied_move_pct_90d, implied_move_perc90, implied_move_perc_90, implied_volatility_90d, iv90d, iv_90d, volatility90, volatility_90, expected_move_180d, implied_move180, implied_move_180, expected_move_pct_180d, implied_move_pct_180d, implied_move_perc180, implied_move_perc_180, implied_volatility_180d, iv180d, iv_180d, volatility180, volatility_180, expected_move_365d, implied_move365, implied_move_365, expected_move_pct_365d, implied_move_pct_365d, implied_move_perc365, implied_move_perc_365, implied_volatility_365d, iv365d, iv_365d, volatility365, volatility_365, call_volume_mid_side, put_volume_mid_side, call_premium_mid_side, put_premium_mid_side, gex_gamma_per_one_percent_move_oi, gex_delta_per_one_percent_move_oi, gex_charm_per_one_percent_move_oi, gex_vanna_per_one_percent_move_oi, gex_gamma_per_one_percent_move_vol, gex_delta_per_one_percent_move_vol, gex_charm_per_one_percent_move_vol, gex_vanna_per_one_percent_move_vol, gex_gamma_per_one_percent_move_dir, gex_charm_per_one_percent_move_dir, gex_vanna_per_one_percent_move_dir, insider_buy_volume3m, insider_buy_volume_3m, insider_sell_volume3m, insider_sell_volume_3m, insider_buy_volume6m, insider_buy_volume_6m, insider_sell_volume6m, insider_sell_volume_6m, insider_buy_volume12m, insider_buy_volume_12m, insider_sell_volume12m, insider_sell_volume_12m
-all keys (215): adx_14,aroon_14_down,aroon_14_up,ask,ask_quantity,atr_14,avg30_volume,avg_30_day_call_oi,avg_30_day_call_volume,avg_30_day_put_oi,avg_30_day_put_volume,avg_3_day_call_volume,avg_3_day_put_volume,avg_7_day_call_volume,avg_7_day_put_volume,bb_14_2_lower,bb_14_2_middle,bb_14_2_upper,bb_20_2_lower,bb_20_2_middle,bb_20_2_upper,bearish_premium,beta,bid,bid_quantity,bullish_premium,call_open_interest,call_premium,call_premium_mid_side,call_volume,call_volume_ask_side,call_volume_bid_side,call_volume_mid_side,cci_14,close,cum_dir_delta,cum_dir_gamma,cum_dir_vega,date,distance_to_52w_high_30d_stddevs,distance_to_52w_low_30d_stddevs,dividend_yield,earnings_perc,ema_14,ema_20,ema_21,ema_50,ema_9,eps_growth_12q,eps_growth_16q,eps_growth_4q,eps_growth_8q,er_time,etf_share_flow,five_year_close,five_year_perc,full_name,gex_charm_per_one_percent_move_dir,gex_charm_per_one_percent_move_oi,gex_charm_per_one_percent_move_vol,gex_daily_call_charm,gex_daily_call_delta,gex_daily_call_gex,gex_daily_call_vanna,gex_daily_net_charm,gex_daily_net_delta,gex_daily_net_gex,gex_daily_net_vanna,gex_daily_put_charm,gex_daily_put_delta,gex_daily_put_gex,gex_daily_put_vanna,gex_delta_per_one_percent_move_oi,gex_delta_per_one_percent_move_vol,gex_gamma_per_one_percent_move_dir,gex_gamma_per_one_percent_move_oi,gex_gamma_per_one_percent_move_vol,gex_net_change,gex_perc_change,gex_ratio,gex_vanna_per_one_percent_move_dir,gex_vanna_per_one_percent_move_oi,gex_vanna_per_one_percent_move_vol,has_options,high,implied_move,implied_move_1,implied_move_14,implied_move_180,implied_move_30,implied_move_365,implied_move_5,implied_move_60,implied_move_7,implied_move_90,implied_move_perc,implied_move_perc_1,implied_move_perc_14,implied_move_perc_180,implied_move_perc_30,implied_move_perc_365,implied_move_perc_5,implied_move_perc_60,implied_move_perc_7,implied_move_perc_90,industry_type,insider_buy_volume_12m,insider_buy_volume_3m,insider_buy_volume_6m,insider_sell_volume_12m,insider_sell_volume_3m,insider_sell_volume_6m,intraday_change,is_index,issue_type,iv30d,iv30d_1d,iv30d_1m,iv30d_1w,iv_percentile_1m,iv_percentile_1y,iv_rank,iv_rank_1m,last_earnings_date,last_earnings_price,latest_dividend,latest_dividend_date,latest_dividend_payment_date,log_52w_range_position_perc,low,macd_12_26_9,macd_12_26_9_histogram,macd_12_26_9_signal,marketcap,mfi_14,net_call_premium,net_premium,net_put_premium,next_dividend_date,next_earnings_date,obv,one_day_perc,one_day_return_stddevs,one_month_close,one_month_perc,one_month_return_stddevs,one_week_close,one_week_perc,one_week_return_stddevs,one_year_close,one_year_perc,open,prev_2_day_option_volume,prev_3_day_option_volume,prev_4_day_option_volume,prev_call_oi,prev_call_volume,prev_close,prev_day_option_volume,prev_put_oi,prev_put_volume,put_call_ratio,put_open_interest,put_premium,put_premium_mid_side,put_volume,put_volume_ask_side,put_volume_bid_side,put_volume_mid_side,quote_time,realized_volatility,reg_sho_status,relative_volume,repeated_hits,rsi_14,rv_1d_last_12q,sector,shares_outstanding,shares_outstanding_growth_12q,shares_outstanding_growth_4q,shares_outstanding_growth_8q,short_int,six_month_close,six_month_perc,sma_10,sma_14,sma_20,sma_200,sma_50,steepness_180_30,stoch_5_3_3_d,stoch_5_3_3_k,stock_volume,three_month_close,three_month_perc,ticker,total_open_interest,ttm_dividend,variance_risk_premium,volatility,volatility_1,volatility_14,volatility_180,volatility_30,volatility_365,volatility_5,volatility_60,volatility_7,volatility_90,week_52_high,week_52_low,willr_14,ytd_close,ytd_perc,z_score
-price-like fields of row 1: {"ask":null,"avg30_volume":"63902269.809523809524","bb_14_2_lower":694.7247527966907,"bb_20_2_lower":700.3844138649783,"bearish_premium":"896901397.0000","bid":null,"bullish_premium":"869904853.0000","close":"731.3","date":"2026-11-27","distance_to_52w_high_30d_stddevs":"1.1722911870703070990815986597","distance_to_52w_low_30d_stddevs":"2.6468404543730322200067455368","earnings_perc":null,"er_time":null,"etf_share_flow":-6700000,"full_name":null,"high":"731.3","implied_move_perc":"0.039","implied_move_perc_1":"0.008","implied_move_perc_14":"0.028","implied_move_perc_180":"0.095","implied_move_perc_30":"0.039","implied_move_perc_365":"0.139","implied_move_perc_5":"0.016","implied_move_perc_60":"0.053","implied_move_perc_7":"0.02","implied_move_perc_90":"0.065","industry_type":null,"issue_type":"ETF","last_earnings_date":null,"last_earnings_price":null,"log_52w_range_position_perc":"0.6930477142109532532588415576","low":"726.09","marketcap":"778528901431","net_premium":"-29044961.0000","next_earnings_date":null,"one_day_perc":"0.0203711455281149713966792242","open":"728.77","prev_close":"716.7","quote_time":null,"rv_1d_last_12q":null,"sector":null,"stock_volume":40436705,"ticker":"SPY","total_open_interest":16923124,"variance_risk_premium":"-0.186180","ytd_close":"681.92","ytd_perc":"0.0724131862975129047395588925"}
-screener ?order=volume&order_direction=desc&min_marketcap=1000000000 -> 200 0.064288s
-   rows 8: SPY  rv0.6 v?; QQQ  rv0.6 v?; NVDA  rv0.5 v?; TSLA  rv0.8 v?; EWZ  rv1.9 v?; IWM  rv0.6 v?; AAPL  rv0.5 v?; MU  rv0.7 v?
-screener ?order=relative_volume&order_direction=desc&min_marketcap=1000000000&min_volume=500000 -> 200 0.060134s
-   rows 8: EWZ  rv1.9 v?; SOXL  rv1.0 v?; TLT  rv1.0 v?; SNDK  rv0.9 v?; IBIT  rv0.8 v?; MSTR  rv0.8 v?; TSLA  rv0.8 v?; MU  rv0.7 v?
-screener ?order=perc_change&order_direction=desc&min_marketcap=1000000000&min_volume=200000 -> 200 0.064881s
-   rows 8: SNDK  rv0.9 v?; SOXL  rv1.0 v?; ANT  rv0.4 v?; EWZ  rv1.9 v?; TQQQ  rv0.6 v?; MU  rv0.7 v?; SLV  rv0.9 v?; IREN  rv0.5 v?
-screener ?order=perc_change&order_direction=asc&min_marketcap=1000000000&min_volume=200000 -> 200 0.062683s
-   rows 8: TLT  rv1.0 v?; IBIT  rv0.8 v?; NVDA  rv0.5 v?; AAPL  rv0.5 v?; GOOGL  rv0.5 v?; MSFT  rv0.4 v?; SPY  rv0.6 v?; NFLX  rv0.5 v?
-screener ?order=premium&order_direction=desc -> 200 0.066917s
-   rows 8: SPX  rv? v?; SPXW  rv? v?; SPY  rv0.6 v?; QQQ  rv0.6 v?; MU  rv0.7 v?; NVDA  rv0.5 v?; TSLA  rv0.8 v?; AMD  rv0.5 v?
-screener ?order=net_premium&order_direction=desc -> 200 0.065830s
-   rows 8: TSLA  rv0.8 v?; AMD  rv0.5 v?; ANT  rv0.4 v?; SPCX  rv0.5 v?; SNDK  rv0.9 v?; AAPL  rv0.5 v?; FSLR  rv0.4 v?; DELL  rv0.9 v?
-screener ?order=implied_move_perc&order_direction=desc&min_marketcap=5000000000 -> 200 0.070697s
-   rows 8: LAB  rv0.3 v?; SMMT  rv0.4 v?; SOXL  rv1.0 v?; IREN  rv0.5 v?; NBIS  rv0.6 v?; CRDO  rv0.6 v?; CRWV  rv0.6 v?; HUT  rv0.3 v?
-screener ?min_change=0.03&min_marketcap=1000000000&order=volume&order_direction=desc -> 200 0.063383s
-   rows 8: TSLA  rv0.8 v?; EWZ  rv1.9 v?; MU  rv0.7 v?; SPCX  rv0.5 v?; AMZN  rv0.5 v?; SOXL  rv1.0 v?; AMD  rv0.5 v?; SNDK  rv0.9 v?
-screener ?is_s_p_500=true&order=perc_change&order_direction=desc -> 200 0.067553s
-   rows 8: SNDK  rv0.9 v?; COHR  rv0.7 v?; LITE  rv0.4 v?; IP  rv0.8 v?; MU  rv0.7 v?; STX  rv0.5 v?; GNRC  rv0.6 v?; WDC  rv0.6 v?
-screener ?issue_types[]=Common%20Stock&order=relative_volume&order_direction=desc&min_marketcap=2000000000 -> 200 0.093398s
-   rows 8: DV  rv5.9 v?; XP  rv2.1 v?; VERA  rv1.9 v?; KNTK  rv1.8 v?; B  rv1.6 v?; RIG  rv1.5 v?; TGLS  rv1.4 v?; VRSN  rv1.4 v?
-/api/screener/stocks/dsl?query=relative_volume%20%3E%203&limit=3 -> 200 35601b 0.052280s
-   top[fields,functions,keywords,operators,scopes,syntax,watchlists] object keys fields,functions,keywords,operators,scopes,syntax,watchlists
-   body {"fields":[{"aliases":[],"description":null,"kind":"boolean","name":"above_52_week_high"},{"aliases":["adx"],"description":null,"kind":"number","name":"adx_14"},{"aliases":[],"description":null,"kind":"number","name":"aroon_14_down"},{"aliases":[],"description":null,"kind":"number","name":"aroon_14_
-/api/short_screener?limit=2 -> 200 15364b 0.079981s
-   top[data] rows 50 keys symbol,market_date,total_float,short_interest,si_float,si_float_with_synth_long_pct_of_total_shares,days_to_cover,fee_rate,rebate_rate,short_shares_available
-   first {"symbol":"AAMC","market_date":"2021-10-15","total_float":6988907,"short_interest":8268,"si_float":"0.001183017602037056724320412333","si_float_with_synth_long_pct_of_total_shares":"0.001181619725103345278630304373","days_to_cover":"1.00","fee_rate":null,"rebate_rate":null,"short_shares_available":n
-   last {"symbol":"ACRO","market_date":"2021-10-15","total_float":34500000,"short_interest":3293,"si_float":"0.00009544927536231884057971014493","si_float_with_synth_long_pct_of_total_shares":"0.00009544016566766540225595278688","days_to_cover":"1.00","fee_rate":null,
-/api/screener/analysts?limit=2 -> 200 417b 0.051914s
-   top[data] rows 2 keys timestamp,ticker,action,target,sector,recommendation,analyst_name,firm
-   first {"timestamp":"2026-11-27T17:01:51.000000Z","ticker":"ULTA","action":"maintained","target":"730.0000","sector":"Consumer Cyclical","recommendation":"buy","analyst_name":"Oliver Chen","firm":"TD Cowen"}
-   last {"timestamp":"2026-11-27T16:45:42.000000Z","ticker":"RDDT","action":"maintained","target":"110.0000","sector":"Communication Services","recommendation":"buy","analyst_name":"Laura Martin","firm":"Needham"}
+/api/stock/SPY/option-contracts?expiry=2026-11-30&limit=500 -> 200 297808b 0.148365s
+   rows 500 expiries 261130 strikes 475..950 calls 288 with_oi 448 with_iv 425 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-contracts?expiry=2026-11-30&limit=1000 -> 200 297808b 0.181630s
+   rows 500 expiries 261130 strikes 475..950 calls 288 with_oi 448 with_iv 425 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-contracts?expiry=2026-11-30&limit=500&page=2 -> 200 11b 0.099527s
+   rows 0 expiries  strikes - calls 0 with_oi 0 with_iv 0 keys 
+/api/stock/SPY/option-contracts?expiry=2026-11-30&limit=500&exclude_zero_oi_chains=true -> 200 283866b 0.157787s
+   rows 476 expiries 261130 strikes 475..935 calls 259 with_oi 476 with_iv 399 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-contracts?expiry=2026-11-30&limit=500&exclude_zero_vol_chains=true -> 200 255481b 0.158464s
+   rows 425 expiries 261130 strikes 475..950 calls 215 with_oi 399 with_iv 425 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-contracts?expiry=2026-12-18&limit=500&exclude_zero_oi_chains=true -> 200 271222b 0.162302s
+   rows 458 expiries 261218 strikes 150..1000 calls 262 with_oi 458 with_iv 340 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-contracts?limit=500&exclude_zero_oi_chains=true -> 200 303044b 0.147097s
+   rows 500 expiries 261127,261130,261218,261204,261201,261231…(21) strikes 300..1100 calls 255 with_oi 500 with_iv 500 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPXW/option-contracts?expiry=2026-11-30&limit=500&exclude_zero_oi_chains=true -> 200 298117b 0.138498s
+   rows 500 expiries 261130 strikes 5000..8075 calls 193 with_oi 500 with_iv 500 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPX/option-contracts?expiry=2026-11-30&limit=500&exclude_zero_oi_chains=true -> 200 298117b 0.140362s
+   rows 500 expiries 261130 strikes 5000..8075 calls 193 with_oi 500 with_iv 500 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPX/option-contracts?expiry=2026-12-18&limit=500&exclude_zero_oi_chains=true -> 200 296900b 0.156329s
+   rows 500 expiries 261218 strikes 2000..9000 calls 200 with_oi 500 with_iv 500 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPX/option-contracts?expiry=2026-12-18&limit=500&exclude_zero_oi_chains=true&page=2 -> 200 278812b 0.137368s
+   rows 500 expiries 261218 strikes 200..13400 calls 362 with_oi 500 with_iv 73 keys delta,theta,gamma,open_interest,volume,option_symbol,last_price,implied_volatility,nbbo_ask,nbbo_bid,rho,vega
+/api/stock/SPY/option-chains?date=2026-11-27 -> 200 267256b 0.115044s
+   rows 12726 expiries  strikes 0..0 calls 0 with_oi 0 with_iv 0 keys 0,1,2,3,4,5,6,7,8,9,10,11
+expiry-strike exposures:
+SPY spot-exposures/expiry-strike?expirations[]=2026-11-30&limit=500 -> 200 258810b
+   rows 267 expiries 2026-11-30 strikes 475..920 price 728.32 time 2026-11-27T18:15:00.000000Z
+SPY spot-exposures/expiry-strike?expirations[]=2026-11-30&expirations[]=2026-12-01&limit=500 -> 200 393980b
+   rows 409 expiries 2026-12-01,2026-11-30 strikes 475..920 price 728.32 time 2026-11-27T18:15:00.000000Z
+SPY spot-exposures/expiry-strike?expirations[]=2026-11-30&min_strike=700&max_strike=760&limit=500 -> 200 67086b
+   rows 61 expiries 2026-11-30 strikes 700..760 price 728.32 time 2026-11-27T18:15:00.000000Z
+SPX strikes by spot-exposures/strike:
+   limit=500: rows 500 strikes 200..7625 price 7295 time 2026-11-27T18:15:00.000000Z
+   min_strike=6900&max_strike=7700&limit=500: rows 161 strikes 6900..7700 price 7295 time 2026-11-27T18:15:00.000000Z
