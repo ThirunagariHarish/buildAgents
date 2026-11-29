@@ -32,3 +32,5 @@ echo "status -> $(G /api/trader/status) $(J '"market="+j.market+" late="+j.late+
 for P in / /options "/options?view=swing" "/?view=swing" /direction /chatter /news /macro /status /me; do printf "%s -> %s; " "$P" "$(curl -s -o "$TMP/p" -b "$TMP/jar" -w '%{http_code}' --max-time 30 "$SITE$P")"; done; echo
 echo "recent web errors: $($K logs deploy/$NS --since=15m 2>/dev/null | grep -i -E 'error|unhandled' | tail -4 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/<email>/g' | cut -c1-260)"
 echo "recent worker errors: $($K logs deploy/$NS-worker --since=30m 2>/dev/null | grep -i -E 'failed|unhandled' | tail -5 | cut -c1-300)"
+G /api/trader/brief >/dev/null; echo "ai -> $(J '"state="+j.ai.state+" error="+j.ai.error+" written="+String(j.ai.written_at).slice(0,19)+" model="+j.ai.model+" headlines="+j.ai.headlines+" lean="+(j.ai.output?j.ai.output.lean:"none")+" stories="+(j.ai.output?j.ai.output.stories.length:0)')"
+echo "settings page -> $(curl -s -o "$TMP/p" -b "$TMP/jar" -w '%{http_code}' --max-time 30 "$SITE/admin/settings"); key row present: $(grep -c 'Anthropic API key' "$TMP/p")"
