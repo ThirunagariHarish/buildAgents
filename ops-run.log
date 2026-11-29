@@ -1,4 +1,4 @@
-run 75 at 2026-11-28T22:47:43Z, commit 5f69d6b
+run 76 at 2026-11-29T02:49:14Z, commit b0d24bb
 
 DOPPLER_TOKEN: missing
 DOPPLER_SERVICE_TOKEN: missing
@@ -6,47 +6,6 @@ GOOGLE_CLIENT_ID: missing
 GOOGLE_CLIENT_SECRET: missing
 
 BOX_KUBECONFIG: set; API server port 6443
-## sync
-Box copy: HEAD 379e702, uncommitted files 0
-GitHub main 25b5abf; branch 688b6c4
-GitHub main is now 688b6c4
-Box copy moved to 688b6c4c
-## wait for the image pin of 688b6c4
-pinned after ~180s
-## deploy
-== code ==
-== Doppler token for the Google keys (copied from the ytclipper namespace: Doppler project dev-platform) ==
-== tidy: deploy Jobs for an image that was never built ==
-== apply ==
-job gate-688b6c4: complete
-job backup-688b6c4: complete
-job migrate-688b6c4: complete
-job role-check-688b6c4: complete
-unusual-options-detector: deployment "unusual-options-detector" successfully rolled out
-unusual-options-detector-worker: deployment "unusual-options-detector-worker" successfully rolled out
-images now: unusual-options-detector=688b6c4 unusual-options-detector-worker=688b6c4 
-== Google keys from Doppler ==
-== the live site ==
-health: {"status":"ok"}
-== Chatter: Discord bot from the analyst-team Doppler secret into the app's encrypted Settings (only if empty) ==
-health: {"status":"ok"}; now ET: Sat 17:46:48
-documents: cross | 00:00:08 | 1368;days:SPY | 00:00:08 | 13266;fed | 00:00:08 | 1112;flow | 00:00:08 | 2125;gamma:SPX | 00:00:08 | 6444;gamma:SPY | 00:00:08 | 4219;inplay | 00:00:08 | 2536;quotes | 00:00:08 | 813;vol:SPY | 00:00:08 | 1119;
-brief feeds: feed:brief_levels | 00:00:09;feed:brief_quotes | 00:00:09;
-worker brief lines:
-{"level":30,"time":1795906054942,"app":"worker","status":"ok","steps":["quotes","gamma_spy","gamma_spx","vol","flow","cross","fed","days","in_play"],"errors":2,"requests":100,"msg":"brief"}
-admin sign-in: 200
-brief -> 200 0.379017s
-phase=closed session=2026-11-30 to_open=2382 live=true quotes_at=22:47:28
-indexes=SPY:731.3/0.41/postmarket,QQQ:650.62/-0.06/postmarket,IWM:275.0486/0.46/postmarket,DIA:508.79/0.23/postmarket spx=7325 ratio=10.0164 premarket=null last_session={"date":"2026-11-27","open":725.86,"high":729.15,"low":719.61,"close":728.32,"change":0.016213199386075017}
-range: spot=731.3 move=1.01% 723.88..738.72 iv=0.1611020179221065 min=390 expiry=2026-11-30 vol_date=2026-11-27 iv30=0.198 rank=40.4432 rv=0.31618 skew=put_rich levels=range_low:723.9:84,prev_close:728.3:66,put_wall:730.0:57,call_wall:735.0:31,range_high:738.7:16,flip:741.3:9 record=0/0
-gamma spy: as_of=2026-11-27 spot=731.3 regime=negative call_wall=735 put_wall=730 flip=741.3 magnet=730 strikes=25 strike_range=690..775 pct=0.536 nearest={"share":0.2137814225031222,"expiry":"2026-11-27"} vendor=null
-gamma spx: as_of=2026-11-27 spot=7325.0 regime=negative call_wall=7500 put_wall=7000 flip=7442.1 magnet=7000 strikes=25 strike_range=6900..7750 pct=0.092 nearest={"share":0.062179250715868405,"expiry":"2026-11-27"} vendor=null
-by_regime={"positive":{"days":69,"median_range":0.0068983710347555295,"up_days":31},"negative":{"days":180,"median_range":0.009732729727627683,"up_days":93}} gap=0.004091608084358489 basis=since_close sessions=250 since=2025-12-01 similar={"bucket":"medium","direction":"up","days":35,"held":28,"filled":13,"extended":18,"avg_open_to_close":-0.000012154794239984034,"median_range":0.008441657745832668}
-cross=TLT:-0.04:quiet:-0.05/69,UUP:-0.02:quiet:0.02/69,VIXY:-0.56:quiet:-0.91/69,HYG:0.01:quiet:0.54/69,USO:0.64:quiet:-0.39/69,GLD:0.18:quiet:0.54/69,IBIT:-0.03:quiet:0.63/69 btc={"last":59297.8,"change":-0.006318573684127582,"at":"2026-11-28T22:47:28.000Z"} yields={"two":4.61,"ten":4.85,"ten_change_bp":-6,"date":"2026-11-25"}
-events: date=2026-11-30 today=Chicago Business Barometer -:medium ahead=8 exp=null earn_before=CHA,HMR,BOSC,PWRL earn_after=RBRK,NNE,PXS,CANG,MOB fed={"decision":null,"blackout":false,"speeches":4,"headlines":0,"tones":""}
-news=8 major=6 in_play=MFG:3.7:67:H,MSFT:0.6:42:H,ETH:-0.3:60:H,AAPL:0.2:45:H,BTC:-0.2:66:H,META:0.1:62:H,SOXL:-2.0:102,SPCX:-0.7:50,INTC:-0.6:49,ANT:-0.5:38,NVDA:-0.5:54:H,SLV:0.4:87
-flow: date=2026-11-27 top=SPY,QQQ,NVDA,ANT,SPCX,TSLA,MU,AMD impact=TSLA:105,AMD:43,ANT:39,SPCX:30,SNDK:27,MSTR:-9,SMH:-10,SPY:-29,SOXL:-43,QQQ:-46 oi=INTC 40C +78014 43;NVDA 165C +53042 1;NVDA 170C +46070 59;MSFT 535C +18972 76;CRWV 47.5P +20001 0;NVDA 152.5C +23677 51;WYNN 100C +29611 12;NVDA 160C +23162 51;NVDA 100P +15469 46;NVDA 155C +15692 88 oi_date=2026-11-27 chatter=0 direction=up macro=77
-status -> 200 0.244281s market=closed late=0 brief=brief_quotes:live,brief_levels:live,brief_in_play:waiting
-/ -> 200; /options -> 200; /options?view=swing -> 200; /?view=swing -> 200; /direction -> 200; /chatter -> 200; /news -> 200; /macro -> 200; /status -> 200; /me -> 200; 
-recent web errors: 
-recent worker errors: 
+calendar page 200 166359b
+2026: January 27-28; March 17-18*; April 28-29; June 16-17*; July 28-29; September 15-16*; October 27-28; December 8-9*
+2027: January 26-27; March 16-17; April 27-28; June 8-9; July 27-28; September 14-15; October 26-27; November 16-17
