@@ -1,4 +1,4 @@
-run 77 at 2026-11-29T03:00:17Z, commit 430b9a4
+run 78 at 2026-11-29T03:37:18Z, commit 816f720
 
 DOPPLER_TOKEN: missing
 DOPPLER_SERVICE_TOKEN: missing
@@ -7,46 +7,29 @@ GOOGLE_CLIENT_SECRET: missing
 
 BOX_KUBECONFIG: set; API server port 6443
 ## sync
-Box copy: HEAD 688b6c4, uncommitted files 0
-GitHub main 1fbcff4; branch 24af010
-GitHub main is now 24af010
-Box copy moved to 24af010e
-## wait for the image pin of 24af010
-pinned after ~180s
-## deploy
-== code ==
-== Doppler token for the Google keys (copied from the ytclipper namespace: Doppler project dev-platform) ==
-== tidy: deploy Jobs for an image that was never built ==
-== apply ==
-job gate-24af010: complete
-job backup-24af010: complete
-job migrate-24af010: complete
-job role-check-24af010: complete
-unusual-options-detector: deployment "unusual-options-detector" successfully rolled out
-unusual-options-detector-worker: deployment "unusual-options-detector-worker" successfully rolled out
-images now: unusual-options-detector=24af010 unusual-options-detector-worker=24af010 
-== Google keys from Doppler ==
-== the live site ==
-health: {"status":"ok"}
-== Chatter: Discord bot from the analyst-team Doppler secret into the app's encrypted Settings (only if empty) ==
-health: {"status":"ok"}; now ET: Sat 22:00:12
-documents: cross | 00:02:02 | 1368;days:SPY | 00:02:02 | 13266;fed | 00:02:02 | 1112;flow | 00:02:02 | 2125;gamma:SPX | 00:02:02 | 9065;gamma:SPY | 00:02:02 | 5638;inplay | 00:02:02 | 780;quotes | 00:02:02 | 808;vol:SPY | 00:02:02 | 1119;
-brief feeds: feed:brief_in_play | 00:02:03;feed:brief_levels | 00:02:03;feed:brief_quotes | 00:02:03;
+Box copy: HEAD 24af010, uncommitted files 0
+GitHub main 4f6d7ba; branch b0b18fb
+GitHub main is now b0b18fb
+Box copy moved to b0b18fb1
+## wait for the image pin of b0b18fb
+STOP: not pinned yet
+health: {"status":"ok"}; now ET: Sat 22:37:07
+documents: cross | 00:38:59 | 1368;days:SPY | 00:38:59 | 13266;fed | 00:38:59 | 1112;flow | 00:38:59 | 2125;gamma:SPX | 00:38:59 | 9065;gamma:SPY | 00:38:59 | 5638;inplay | 00:38:59 | 780;quotes | 00:08:59 | 809;vol:SPY | 00:38:59 | 1119;
+brief feeds: feed:brief_in_play | 00:39:00;feed:brief_levels | 00:39:00;feed:brief_quotes | 00:09:00;
 worker brief lines:
-{"level":30,"time":1795921097797,"app":"worker","status":"ok","steps":["quotes","gamma_spy","gamma_spx","vol","flow","cross","fed","days","in_play"],"errors":1,"requests":105,"msg":"brief"}
 admin sign-in: 200
-brief -> 200 0.336940s
-phase=closed session=2026-11-30 to_open=2130 live=true quotes_at=02:58:10
+brief -> 200 0.495072s
+phase=closed session=2026-11-30 to_open=2093 live=true quotes_at=03:28:10
 indexes=SPY:731.3/0.41/postmarket,QQQ:650.62/-0.06/postmarket,IWM:275.0486/0.46/postmarket,DIA:508.79/0.23/postmarket spx=7325 ratio=10.0164 premarket=null last_session={"date":"2026-11-27","open":725.86,"high":729.15,"low":719.61,"close":728.32,"change":0.016213199386075017}
 range: spot=731.3 move=1.01% 723.88..738.72 iv=0.1611020179221065 min=390 expiry=2026-11-30 vol_date=2026-11-27 iv30=0.198 rank=40.4432 rv=0.31618 skew=put_rich levels=put_wall:700.0:100,range_low:723.9:84,prev_close:728.3:66,range_high:738.7:16,flip:739.7:13,call_wall:750.0:1 record=0/0
-gamma spy: as_of=2026-11-27 spot=731.3 regime=negative call_wall=750 put_wall=700 flip=739.7 magnet=730 strikes=25 strike_range=690..775 pct=0.536 nearest={"share":0.1521531940693694,"expiry":"2026-11-30"} vendor=null
-gamma spx: as_of=2026-11-27 spot=7325.0 regime=negative call_wall=7400 put_wall=7000 flip=7444.9 magnet=7000 strikes=25 strike_range=6900..7750 pct=0.092 nearest={"share":0.05414837503710688,"expiry":"2026-11-30"} vendor=null
+near=undefined gamma spy: as_of=2026-11-27 spot=731.3 regime=negative call_wall=750 put_wall=700 flip=739.7 magnet=730 strikes=25 strike_range=690..775 pct=0.536 nearest={"share":0.1521531940693694,"expiry":"2026-11-30"} vendor=null
+near=undefined gamma spx: as_of=2026-11-27 spot=7325.0 regime=negative call_wall=7400 put_wall=7000 flip=7444.9 magnet=7000 strikes=25 strike_range=6900..7750 pct=0.092 nearest={"share":0.05414837503710688,"expiry":"2026-11-30"} vendor=null
 by_regime={"positive":{"days":69,"median_range":0.0068983710347555295,"up_days":31},"negative":{"days":180,"median_range":0.009732729727627683,"up_days":93}} gap=0.004091608084358489 basis=since_close sessions=250 since=2025-12-01 similar={"bucket":"medium","direction":"up","days":35,"held":28,"filled":13,"extended":18,"avg_open_to_close":-0.000012154794239984034,"median_range":0.008441657745832668}
-cross=TLT:-0.04:quiet:-0.05/69,UUP:-0.02:quiet:0.02/69,VIXY:-0.56:quiet:-0.91/69,HYG:0.01:quiet:0.54/69,USO:0.64:quiet:-0.39/69,GLD:0.18:quiet:0.54/69,IBIT:-0.03:quiet:0.63/69 btc={"last":59294,"change":-0.009911901629051756,"at":"2026-11-29T02:58:11.000Z"} yields={"two":4.61,"ten":4.85,"ten_change_bp":-6,"date":"2026-11-25"}
+cross=TLT:-0.04:quiet:-0.05/69,UUP:-0.02:quiet:0.02/69,VIXY:-0.56:quiet:-0.91/69,HYG:0.01:quiet:0.54/69,USO:0.64:quiet:-0.39/69,GLD:0.18:quiet:0.54/69,IBIT:-0.03:quiet:0.63/69 btc={"last":59299.19,"change":-0.010949753059301015,"at":"2026-11-29T03:28:09.000Z"} yields={"two":4.61,"ten":4.85,"ten_change_bp":-6,"date":"2026-11-25"}
 events: date=2026-11-30 today=Chicago Business Barometer -:medium ahead=8 exp=null earn_before=CHA earn_after=RBRK fed={"decision":"2026-12-09","blackout":true,"speeches":4,"headlines":0,"tones":""}
 news=8 major=6 in_play=MFG:3.7:67:H,SOXL:-2.0:102
 flow: date=2026-11-27 top=SPY,QQQ,NVDA,ANT,SPCX,TSLA,MU,AMD impact=TSLA:105,AMD:43,ANT:39,SPCX:30,SNDK:27,MSTR:-9,SMH:-10,SPY:-29,SOXL:-43,QQQ:-46 oi=INTC 40C +78014 43;NVDA 165C +53042 1;NVDA 170C +46070 59;MSFT 535C +18972 76;CRWV 47.5P +20001 0;NVDA 152.5C +23677 51;WYNN 100C +29611 12;NVDA 160C +23162 51;NVDA 100P +15469 46;NVDA 155C +15692 88 oi_date=2026-11-27 chatter=0 direction=up macro=77
-status -> 200 0.170768s market=closed late=0 brief=brief_quotes:live,brief_levels:live,brief_in_play:live
+status -> 200 0.300333s market=closed late=0 brief=brief_quotes:live,brief_levels:live,brief_in_play:waiting
 / -> 200; /options -> 200; /options?view=swing -> 200; /?view=swing -> 200; /direction -> 200; /chatter -> 200; /news -> 200; /macro -> 200; /status -> 200; /me -> 200; 
 recent web errors: 
 recent worker errors: 
