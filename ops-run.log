@@ -1,4 +1,4 @@
-run 84 at 2026-11-30T20:31:57Z, commit 62def0b
+run 85 at 2026-11-30T21:41:35Z, commit 2004f24
 
 DOPPLER_TOKEN: missing
 DOPPLER_SERVICE_TOKEN: missing
@@ -6,30 +6,53 @@ GOOGLE_CLIENT_ID: missing
 GOOGLE_CLIENT_SECRET: missing
 
 BOX_KUBECONFIG: set; API server port 6443
-health: {"status":"ok"}; now ET: Mon 15:31:43
-documents: cross | 00:01:10 | 1368;days:SPY | 03:34:11 | 13280;fed | 00:01:10 | 1112;flow | 00:01:10 | 2072;gamma:SPX | 00:01:10 | 13672;gamma:SPY | 00:01:10 | 7830;inplay | 00:01:10 | 2372;log | 06:06:12 | 360;quotes | 00:02:10 | 818;vol:SPY | 00:01:10 | 1114;
-brief feeds: feed:brief_in_play | 00:01:11;feed:brief_levels | 00:01:11;feed:brief_quotes | 00:02:11;
+## sync
+Box copy: HEAD a343e75, uncommitted files 0
+GitHub main 51e5554; branch d0ee932
+GitHub main is now d0ee932
+Box copy moved to d0ee932f
+## wait for the image pin of d0ee932
+pinned after ~180s
+## deploy
+== code ==
+== Doppler token for the Google keys (copied from the ytclipper namespace: Doppler project dev-platform) ==
+== tidy: deploy Jobs for an image that was never built ==
+== apply ==
+job gate-d0ee932: complete
+job backup-d0ee932: complete
+job migrate-d0ee932: complete
+job role-check-d0ee932: complete
+unusual-options-detector: deployment "unusual-options-detector" successfully rolled out
+unusual-options-detector-worker: deployment "unusual-options-detector-worker" successfully rolled out
+images now: unusual-options-detector=d0ee932 unusual-options-detector-worker=d0ee932 
+== Google keys from Doppler ==
+== the live site ==
+health: {"status":"ok"}
+== Chatter: Discord bot from the analyst-team Doppler secret into the app's encrypted Settings (only if empty) ==
+health: {"status":"ok"}; now ET: Mon 16:41:21
+documents: cross | 00:10:17 | 1368;days:SPY | 00:10:17 | 13281;fed | 00:10:17 | 1112;flow | 00:10:17 | 2060;gamma:SPX | 00:10:17 | 13813;gamma:SPY | 00:10:17 | 7882;inplay | 00:10:17 | 788;log | 00:40:42 | 372;quotes | 00:00:17 | 800;vol:SPY | 00:10:17 | 1114;
+brief feeds: feed:brief_in_play | 00:10:18;feed:brief_levels | 00:10:18;feed:brief_quotes | 00:00:18;
 worker brief lines:
-{"level":30,"time":1796070649487,"app":"worker","status":"ok","steps":["gamma_spy","gamma_spx","vol","flow","cross","fed","in_play"],"errors":0,"requests":87,"msg":"brief"}
+{"level":30,"time":1796074273197,"app":"worker","status":"ok","steps":["quotes","gamma_spy","gamma_spx","vol","flow","cross","fed","days","in_play"],"errors":0,"requests":112,"msg":"brief"}
 admin sign-in: 200
-brief -> 200 0.559555s
-phase=open session=2026-11-30 to_open=null live=true quotes_at=20:29:39
-indexes=SPY:733.64/0.73/regular,QQQ:658.49/1.15/regular,IWM:274.115/0.12/regular,DIA:508.8775/0.25/regular spx=7348 ratio=10.0159 premarket=null last_session={"date":"2026-11-30","open":731.83,"high":733.52,"low":728.83,"close":731.74,"change":0.004695738137082461}
-range: spot=733.64 move=0.31% 731.40..735.88 iv=0.178 min=29 expiry=null vol_date=2026-11-30 iv30=0.178 rank=31.2096 rv=0.318109 skew=put_rich levels=prev_close:728.3:99,put_wall:730.0:95,range_low:731.4:84,call_wall_near:735.0:27,flip:735.2:25,range_high:735.9:16 record=0/0
-near={"call_wall":735,"put_wall":730} gamma spy: as_of=2026-11-30 spot=733.6 regime=negative call_wall=735 put_wall=730 flip=735.2 magnet=735 strikes=25 strike_range=690..775 pct=0.5378486055776892 nearest={"share":0.18395788363606433,"expiry":"2026-11-30"} vendor={"at":"2026-11-30T20:30:39.440Z","call_wall":735,"put_wall":733,"flip":731.36}
-near={"call_wall":7350,"put_wall":7300} gamma spx: as_of=2026-11-30 spot=7348.1 regime=negative call_wall=7400 put_wall=7000 flip=7462.5 magnet=7000 strikes=25 strike_range=7000..7750 pct=0.11155378486055777 nearest={"share":0.07375025695246831,"expiry":"2026-11-30"} vendor={"at":"2026-11-30T20:30:42.000Z","call_wall":7380,"put_wall":7325,"flip":7346.86}
-by_regime={"positive":{"days":69,"median_range":0.0068983710347555295,"up_days":31},"negative":{"days":181,"median_range":0.009732064069310367,"up_days":94}} gap=0.003363905975395376 basis=open sessions=250 since=2025-12-02 similar={"bucket":"small","direction":"up","days":51,"held":36,"filled":30,"extended":30,"avg_open_to_close":0.00040941669837633296,"median_range":0.007832254885433923}
-cross=TLT:0.38:unlinked:-0.04/69,UUP:0.37:unlinked:0.03/69,VIXY:-4.89:tailwind:-0.91/69,HYG:0.12:quiet:0.54/69,USO:-0.07:quiet:-0.39/69,GLD:-0.62:quiet:0.53/69,IBIT:-3.48:headwind:0.63/69 btc={"last":57784.9,"change":-0.03951308872414494,"at":"2026-11-30T20:29:40.000Z"} yields={"two":4.61,"ten":4.85,"ten_change_bp":-6,"date":"2026-11-25"}
-events: date=2026-11-30 today=Chicago Business Barometer -:medium ahead=8 exp=null earn_before=CHA earn_after=RBRK fed={"decision":"2026-12-09","blackout":true,"speeches":4,"headlines":0,"tones":""}
-news=0 major=0 in_play=RBRK:4.5:155:E,GOOGL:6.2:76:H,ANT:13.9:53:H,CIEN:7.0:48:H,IREN:9.4:93,SOXL:9.4:83,MU:7.8:80,SNDK:5.5:98,TSLA:3.4:92:H,HPE:3.6:63:H,MARA:3.0:65:H,AVGO:4.6:47
-flow: date=2026-11-30 top=SPY,MU,NVDA,TSLA,QQQ,TLT,AAPL,ANT impact=QQQ:74,LMT:66,GOOGL:46,AMD:30,GOOG:23,AAPL:-13,NVDA:-13,SNDK:-24,MRVL:-44,SPY:-60 oi=NVDA 165C +42312 99;INTC 40C +23525 50;AMZN 280C +23158 95;ANT 95C +17371 64;AAPL 380C +29174 13;GOOGL 300C +29948 95;AAPL 400C +42275 92;NVDA 215C +39685 0;GOOGL 325C +38039 29;MSTR 85C +24410 20 oi_date=2026-11-30 chatter=6 direction=none macro=77
-status -> 200 0.180579s market=open late=0 brief=brief_quotes:live,brief_levels:live,brief_in_play:live
+brief -> 200 0.598382s
+phase=after session=2026-12-01 to_open=1009 live=true quotes_at=21:41:04
+indexes=SPY:732.87/-0.01/postmarket,QQQ:657.47/-0.10/postmarket,IWM:273.76/0.06/postmarket,DIA:508.17/0.15/postmarket spx=7353 ratio=10.0334 premarket=null last_session={"date":"2026-11-30","open":731.83,"high":735.74,"low":728.83,"close":732.92,"change":0.006315905096660579}
+range: spot=732.87 move=1.21% 723.98..741.76 iv=0.1925442669023386 min=390 expiry=2026-12-01 vol_date=2026-11-30 iv30=0.179 rank=31.6713 rv=0.317327 skew=put_rich levels=range_low:724.0:84,put_wall:730.0:63,prev_close:732.9:50,flip:734.4:43,call_wall_near:735.0:41,range_high:741.8:16,call_wall:750.0:3 record=1/1
+near={"call_wall":735,"put_wall":730} gamma spy: as_of=2026-11-30 spot=732.9 regime=negative call_wall=750 put_wall=730 flip=734.4 magnet=730 strikes=25 strike_range=690..775 pct=0.5378486055776892 nearest={"share":0.18395788363606433,"expiry":"2026-11-30"} vendor={"at":"2026-11-30T21:15:00.000Z","call_wall":735,"put_wall":732,"flip":732.5}
+near={"call_wall":7360,"put_wall":7350} gamma spx: as_of=2026-11-30 spot=7353.2 regime=negative call_wall=7400 put_wall=7000 flip=7461.1 magnet=7000 strikes=25 strike_range=7000..7750 pct=0.11155378486055777 nearest={"share":0.07375025695246831,"expiry":"2026-11-30"} vendor={"at":"2026-11-30T21:31:06.000Z","call_wall":7355,"put_wall":7340,"flip":7345.84}
+by_regime={"positive":{"days":69,"median_range":0.0068983710347555295,"up_days":31},"negative":{"days":181,"median_range":0.009732064069310367,"up_days":94}} gap=-0.00006822026960640049 basis=since_close sessions=250 since=2025-12-02 similar={"bucket":"flat","direction":"flat","days":61,"held":0,"filled":55,"extended":0,"avg_open_to_close":-0.0005706840657422129,"median_range":0.007400444821012389}
+cross=TLT:-0.36:unlinked:-0.04/69,UUP:0.07:quiet:0.03/69,VIXY:0.00:quiet:-0.91/69,HYG:0.00:quiet:0.54/69,USO:0.02:quiet:-0.39/69,GLD:0.01:quiet:0.53/69,IBIT:1.00:quiet:0.64/69 btc={"last":58774.71,"change":-0.01102275474976444,"at":"2026-11-30T21:41:05.000Z"} yields={"two":4.61,"ten":4.85,"ten_change_bp":-6,"date":"2026-11-25"}
+events: date=2026-12-01 today=US Manufacturing PMI:medium|Construction Spending:low|Federal Reserve Vice Chairma:low|ISM Report On Business Manuf:medium|Job Openings & Labor Turnove:medium ahead=8 exp=null earn_before=CPRT,NIO earn_after=CRWD,MRVL,OKTA,NTAP,TCOM,MDB fed={"decision":"2026-12-09","blackout":true,"speeches":4,"headlines":0,"tones":""}
+news=8 major=8 in_play=RBRK:-12.2:270:E,MSTR:1.7:239
+flow: date=2026-11-30 top=SPY,MU,NVDA,TSLA,QQQ,TLT,AAPL,SPCX impact=LMT:73,QQQ:65,GOOGL:51,GOOG:29,NBIS:23,IBIT:-12,AAPL:-18,SNDK:-21,MRVL:-44,SPY:-61 oi=NVDA 165C +42312 99;INTC 40C +23525 50;AMZN 280C +23158 95;ANT 95C +17371 64;AAPL 380C +29174 13;GOOGL 300C +29948 95;AAPL 400C +42275 92;NVDA 215C +39685 0;GOOGL 325C +38039 29;MSTR 85C +24410 20 oi_date=2026-11-30 chatter=6 direction=none macro=77
+status -> 200 0.361146s market=extended late=0 brief=brief_quotes:live,brief_levels:live,brief_in_play:live
 / -> 200; /options -> 200; /options?view=swing -> 200; /?view=swing -> 200; /direction -> 200; /chatter -> 200; /news -> 200; /macro -> 200; /status -> 200; /me -> 200; 
 recent web errors: 
 recent worker errors: 
 ai -> state=off error=null written=null model=null headlines=0 lean=none stories=0
 settings page -> 200; key row present: 0
-in play detail: RBRK last=118.02 prev=112.89 vol=4415391 avg=2851072 e=after_close_today s=4.9; GOOGL last=291.94 prev=274.96 vol=33626059 avg=44388261 e=null s=4.8; ANT last=104.688 prev=91.88 vol=198053478 avg=377068104 e=null s=4.6; CIEN last=274.565 prev=256.58 vol=1542887 avg=3219342 e=null s=4.5; IREN last=14.89 prev=13.61 vol=78501691 avg=83972096 e=null s=4.0; SOXL last=39.9945 prev=36.57 vol=235666505 avg=285011687 e=null s=3.9; MU last=697.4 prev=646.95 vol=29126645 avg=36569568 e=null s=3.9; SNDK last=90.06 prev=85.36 vol=113103650 avg=114922219 e=null s=3.8; TSLA last=413.521 prev=400 vol=32241214 avg=35144648 e=null s=3.7; HPE last=44.31 prev=42.76 vol=11726007 avg=18652131 e=null s=3.5; MARA last=5.759 prev=5.59 vol=26249250 avg=40171720 e=null s=3.2; AVGO last=326.67 prev=312.34 vol=15003530 avg=31659158 e=null s=2.8
-brief step lines (4h): {"level":30,"time":1796065250190,"app":"worker","status":"ok","steps":["gamma_spy","gamma_spx","vol","flow","cross","fed","in_play"],"errors":0,"requests":87,"msg":"brief"} {"level":30,"time":1796067051800,"app":"worker","status":"ok","steps":["gamma_spy","gamma_spx","vol","flow","cross","fed","in_play"],"errors":0,"requests":90,"msg":"brief"} {"level":30,"time":1796068854121,"app":"worker","status":"ok","steps":["gamma_spy","gamma_spx","vol","flow","cross","fed","in_play"],"errors":0,"requests":88,"msg":"brief"} {"level":30,"time":1796070649487,"app":"worker","status":"ok","steps":["gamma_spy","gamma_spx","vol","flow","cross","fed","in_play"],"errors":0,"requests":87,"msg":"brief"} 
-log doc: 1 | 2026-11-30 | 730.77 | 0.01014847321744201 | 723.3538002268898 | 738.18619977311 | negative | 0.003363905975395376 |  | 09:25;
-quotes cadence: 02:17; vol/gamma dates: flow | 2026-11-30 |  | 00:01:17;gamma:SPX |  | 2026-11-30 | 00:01:17;gamma:SPY |  | 2026-11-30 | 00:01:17;vol:SPY | 2026-11-30 |  | 00:01:17;
+in play detail: RBRK last=102.4875 prev=116.73 vol=7698319 avg=2851072 e=after_close_today s=6.7; MSTR last=80.9 prev=79.55 vol=50367109 avg=21048560 e=null s=3.2
+brief step lines (4h): {"level":30,"time":1796074273197,"app":"worker","status":"ok","steps":["quotes","gamma_spy","gamma_spx","vol","flow","cross","fed","days","in_play"],"errors":0,"requests":112,"msg":"brief"} 
+log doc: 1 | 2026-11-30 | 730.77 | 0.01014847321744201 | 723.3538002268898 | 738.18619977311 | negative | 0.003363905975395376 | 732.055 | 09:25;
+quotes cadence: 00:29; vol/gamma dates: flow | 2026-11-30 |  | 00:10:30;gamma:SPX |  | 2026-11-30 | 00:10:30;gamma:SPY |  | 2026-11-30 | 00:10:30;vol:SPY | 2026-11-30 |  | 00:10:30;
